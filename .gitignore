@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.html.bak
+report.html
+live.jsonl
+.env
+.venv/
